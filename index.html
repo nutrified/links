@@ -1,103 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nutrified Links - The Pawsitive Choice for Pet Wellness</title>
-    <meta name="description" content="Discover Nutrified's all-natural, sustainable pet products. Our Pure Goodness line ensures optimal nutrition and care for your furry friends.">
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://links.nutrified.com/">
-    <meta property="og:title" content="Nutrified LinkTree - The Pawsitive Choice for Pet Wellness">
-    <meta property="og:description" content="Discover Nutrified's all-natural, sustainable pet products. Our Pure Goodness line ensures optimal nutrition and care for your furry friends.">
-    <meta property="og:image" content="https://www.nutrified.com/wp-content/uploads/2023/11/Nutrified-Social-Image.jpeg">
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://links.nutrified.com/">
-    <meta property="twitter:title" content="Nutrified LinkTree - The Pawsitive Choice for Pet Wellness">
-    <meta property="twitter:description" content="Discover Nutrified's all-natural, sustainable pet products. Our Pure Goodness line ensures optimal nutrition and care for your furry friends.">
-    <meta property="twitter:image" content="https://www.nutrified.com/wp-content/uploads/2023/11/Nutrified-Social-Image.jpeg">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Nutrified",
-      "url": "https://www.nutrified.com",
-      "logo": "https://nutrified.com/wp-content/uploads/2023/06/nutrified-logo-horizontal-300x69.png",
-      "sameAs": [
-        "https://www.youtube.com/@nutrified_vet",
-        "https://www.linkedin.com/company/nutrified",
-        "https://www.instagram.com/nutrified.vet",
-        "https://www.tiktok.com/@nutrified.vet",
-        "https://x.com/nutrified_vet",
-        "https://www.facebook.com/nutrified.vet",
-        "https://www.pinterest.com/nutrified_vet/",
-        "https://www.threads.net/@nutrified.vet"
-      ],
-      "description": "Nutrified offers all-natural, sustainable pet products. Our Pure Goodness line ensures optimal nutrition and care for pets.",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+35725000094",
-        "contactType": "customer service"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrified — Links</title>
+  <meta name="description" content="Premium pet supplements crafted with love. Empowering healthier, happier pets — naturally.">
+  <meta property="og:title" content="Nutrified — Links">
+  <meta property="og:description" content="Premium pet supplements crafted with love. Empowering healthier, happier pets — naturally.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Brand Colors */
+      --aqua-lick: #5AC3C3;
+      --chilly-chomp: #00A0A0;
+      --muddy-mischief: #133838;
+      --naptime-nibble: #F9F1E9;
+      --dreamy-paws: #D6CAF6;
+      --zoomie-zest: #CEF65F;
+      --white: #FFFFFF;
+      --black: #333333;
+
+      /* Semantic */
+      --bg-page: #F9FBFB;
+      --bg-card: #FFFFFF;
+      --text-primary: var(--muddy-mischief);
+      --text-dark: #333333;
+      --text-muted: #999999;
+      --border-light: #E5E5E5;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      background: var(--naptime-nibble);
+      color: var(--muddy-mischief);
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      padding: 2.5rem 1rem;
+    }
+
+    /* Card container — matches email layout pattern */
+    .card {
+      width: 100%;
+      max-width: 28rem;
+      background: var(--white);
+      border-radius: 1rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 8px 24px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+    }
+
+    /* Header — dark muddy-mischief section like email header */
+    .header {
+      background: var(--muddy-mischief);
+      padding: 2.5rem 2rem 2rem;
+      text-align: center;
+    }
+
+    .header img {
+      max-width: 10rem;
+      height: auto;
+      margin-bottom: 1.25rem;
+    }
+
+    .avatar {
+      width: 5.5rem;
+      height: 5.5rem;
+      border-radius: 50%;
+      border: 3px solid var(--aqua-lick);
+      margin: 0 auto 1rem;
+      overflow: hidden;
+      background: var(--muddy-mischief);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Placeholder avatar with paw when no image */
+    .avatar-placeholder {
+      width: 5.5rem;
+      height: 5.5rem;
+      border-radius: 50%;
+      border: 3px solid var(--aqua-lick);
+      margin: 0 auto 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(90, 195, 195, 0.15);
+    }
+
+    .avatar-placeholder svg {
+      width: 2.5rem;
+      height: 2.5rem;
+      color: var(--aqua-lick);
+    }
+
+    .brand-name {
+      font-size: 1.625rem;
+      font-weight: 600;
+      color: var(--white);
+      line-height: normal;
+      margin-bottom: 0.5rem;
+    }
+
+    .bio {
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 150%;
+      color: var(--aqua-lick);
+      max-width: 20rem;
+      margin: 0 auto;
+    }
+
+    /* Social icons row */
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
+    .social-link {
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--aqua-lick);
+      background: rgba(90, 195, 195, 0.12);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .social-link:hover {
+      background: var(--aqua-lick);
+      color: var(--muddy-mischief);
+    }
+
+    .social-link svg {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    .social-link.fb svg {
+      width: 1.125rem;
+      height: 1.125rem;
+    }
+
+    /* Links section */
+    .links {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    /* btn-dark — exact brand button style */
+    .btn-dark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      background: var(--muddy-mischief);
+      color: var(--white);
+      box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+      border: none;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+      width: 100%;
+    }
+
+    .btn-dark:hover {
+      background: var(--chilly-chomp);
+    }
+
+    /* btn-outline — exact brand button style */
+    .btn-outline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      border: 2px solid var(--muddy-mischief);
+      color: var(--muddy-mischief);
+      background: transparent;
+      box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      width: 100%;
+    }
+
+    .btn-outline:hover {
+      background: var(--muddy-mischief);
+      color: var(--white);
+    }
+
+    /* btn-light — exact brand button style */
+    .btn-light {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      background: var(--chilly-chomp);
+      color: var(--white);
+      box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+      border: none;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+      width: 100%;
+    }
+
+    .btn-light:hover {
+      background: var(--aqua-lick);
+    }
+
+    /* Footer — dark section like email footer */
+    .footer {
+      background: var(--muddy-mischief);
+      padding: 1.25rem 2rem;
+      text-align: center;
+    }
+
+    .footer-tagline {
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--aqua-lick);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-company {
+      font-size: 0.75rem;
+      color: var(--white);
+      opacity: 0.6;
+    }
+
+    /* Focus styles for accessibility */
+    .btn-dark:focus-visible,
+    .btn-outline:focus-visible,
+    .btn-light:focus-visible,
+    .social-link:focus-visible {
+      outline: 2px solid var(--chilly-chomp);
+      outline-offset: 2px;
+    }
+
+    /* Active/tap state */
+    .btn-dark:active,
+    .btn-outline:active,
+    .btn-light:active {
+      transform: scale(0.98);
+      transition-duration: 0.1s;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
       }
     }
-    </script>
+
+    /* Large screens */
+    @media (min-width: 2560px) {
+      html {
+        font-size: 14px;
+      }
+    }
+  </style>
 </head>
-
 <body>
-    <div class="container">
-        <div class="logo-container">
-            <img src="img/nutrified.png" alt="Nutrified Logo" class="logo">
-        </div>
-        <p class="tagline">The Pawsitive Choice</p>
-        <p class="about">At Nutrified, we're passionate about enhancing the health and happiness of pets through all-natural, sustainable products. Our Pure Goodness line embodies our commitment to providing only the best nature has to offer, ensuring that every wag, purr, and chirp is backed by optimal nutrition and care.</p>
-        <div class="link-group">
-            <h2 class="group-title">Our Websites/Projects</h2>
-            <div class="link-list">
-                <a href="https://www.nutrified.com" class="link-item"><i class="fas fa-globe"></i>Website</a>
-                <a href="https://www.mineo.cy" class="link-item"><i class="fas fa-building"></i>Mineo Minerals</a>
-                <a href="https://www.ampawssadors.com" class="link-item"><i class="fas fa-paw"></i>Ampawssadors</a>
-                <a href="https://gallery.ampawssadors.com" class="link-item"><i class="fas fa-images"></i>Ampawssadors Gallery</a>
-                <a href="https://www.tinypaws.com" class="link-item"><i class="fas fa-heart"></i>TinyPaws (Launching Soon)</a>
-            </div>
-        </div>
-        <div class="link-group">
-            <h2 class="group-title">Socials</h2>
-            <div class="link-list">
-                <a href="https://www.youtube.com/@nutrified_vet" class="link-item"><i class="fab fa-youtube"></i>YouTube</a>
-                <a href="https://www.linkedin.com/company/nutrified/posts/?feedView=all" class="link-item"><i class="fab fa-linkedin"></i>LinkedIn</a>
-                <a href="https://www.instagram.com/nutrified.vet" class="link-item"><i class="fab fa-instagram"></i>Instagram</a>
-                <a href="https://www.tiktok.com/@nutrified.vet" class="link-item"><i class="fab fa-tiktok"></i>TikTok</a>
-                <a href="https://x.com/nutrified_vet" class="link-item"><i class="fab fa-twitter"></i>Twitter</a>
-                <a href="https://www.facebook.com/nutrified.vet" class="link-item"><i class="fab fa-facebook"></i>Facebook</a>
-                <a href="https://www.pinterest.com/nutrified_vet/" class="link-item"><i class="fab fa-pinterest"></i>Pinterest</a>
-                <a href="https://www.threads.net/@nutrified.vet" class="link-item"><i class="fas fa-at"></i>Threads</a>
-            </div>
-        </div>
-        <div class="link-group">
-            <h2 class="group-title">Contact</h2>
-            <div class="link-list">
-                <a href="https://wa.me/35725000094" class="link-item"><i class="fab fa-whatsapp"></i>WhatsApp</a>
-                <a href="mailto:info@nutrified.com" class="link-item"><i class="fa-solid fa-envelope"></i>Email</a>
-            </div>
-        </div>
-    </div>
-    <script>
-    document.addEventListener('DOMContentLoaded', function() {
-        const links = document.querySelectorAll('.link-item');
-        links.forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                setTimeout(() => {
-                    window.open(this.href, '_blank');
-                }, 200);
-            });
-        });
-    });
-    </script>
-</body>
+  <main class="card">
 
+    <!-- Header — muddy-mischief dark section -->
+    <div class="header">
+      <!-- Logo -->
+      <img src="https://cdn.nutrified.com/emails/2025-09/logo.png" alt="Nutrified" />
+
+      <!-- Profile Picture -->
+      <div class="avatar-placeholder" role="img" aria-label="Nutrified">
+        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.5 9.433v.567c0 1.25-1.017 2.267-2.267 2.267s-2.267-1.017-2.267-2.267v-.567c0-1.25 1.017-2.267 2.267-2.267S18.5 8.183 18.5 9.433z" fill="currentColor"/>
+          <path d="M15.1 3.767V4.9c0 1.25-1.017 2.267-2.267 2.267S10.567 6.15 10.567 4.9V3.767c0-1.25 1.017-2.267 2.267-2.267s2.266 1.017 2.266 2.267z" fill="currentColor"/>
+          <path d="M9.433 3.767V4.9c0 1.25-1.017 2.267-2.267 2.267S4.9 6.15 4.9 4.9V3.767C4.9 2.517 5.917 1.5 7.167 1.5s2.266 1.017 2.266 2.267z" fill="currentColor"/>
+          <path d="M6.033 9.433V10c0 1.25-1.017 2.267-2.267 2.267S1.5 11.25 1.5 10v-.567c0-1.25 1.017-2.267 2.267-2.267s2.266 1.017 2.266 2.267z" fill="currentColor"/>
+          <path d="M14.158 18.5c-.308 0-.608-.075-.883-.208l-.409-.209c-1.541-.766-3.483-.766-5.025 0l-.408.209a1.91 1.91 0 01-.883.208c-2.159 0-3.334-2.791-2.25-4.158l3.308-4.025c1.233-1.5 3.55-1.5 4.783 0l4.017 4.025c1.083 1.367-.092 4.158-2.25 4.158z" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <!-- Bio -->
+      <p class="bio">Premium pet supplements crafted with love. Empowering healthier, happier pets — naturally.</p>
+
+      <!-- Social icons -->
+      <nav class="socials" aria-label="Social media">
+        <a href="https://www.instagram.com/nutrified.vet" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 1.80078C12.6719 1.80078 12.9883 1.8125 14.0391 1.85937C15.0156 1.90234 15.543 2.06641 15.8945 2.20313C16.3594 2.38281 16.6953 2.60156 17.043 2.94922C17.3945 3.30078 17.6094 3.63281 17.7891 4.09766C17.9258 4.44922 18.0898 4.98047 18.1328 5.95312C18.1797 7.00781 18.1914 7.32422 18.1914 9.99219C18.1914 12.6641 18.1797 12.9805 18.1328 14.0313C18.0898 15.0078 17.9258 15.5352 17.7891 15.8867C17.6094 16.3516 17.3906 16.6875 17.043 17.0352C16.6914 17.3867 16.3594 17.6016 15.8945 17.7813C15.543 17.918 15.0117 18.082 14.0391 18.125C12.9844 18.1719 12.668 18.1836 10 18.1836C7.32813 18.1836 7.01172 18.1719 5.96094 18.125C4.98438 18.082 4.45703 17.918 4.10547 17.7813C3.64063 17.6016 3.30469 17.3828 2.95703 17.0352C2.60547 16.6836 2.39063 16.3516 2.21094 15.8867C2.07422 15.5352 1.91016 15.0039 1.86719 14.0313C1.82031 12.9766 1.80859 12.6602 1.80859 9.99219C1.80859 7.32031 1.82031 7.00391 1.86719 5.95312C1.91016 4.97656 2.07422 4.44922 2.21094 4.09766C2.39063 3.63281 2.60938 3.29688 2.95703 2.94922C3.30859 2.59766 3.64063 2.38281 4.10547 2.20313C4.45703 2.06641 4.98828 1.90234 5.96094 1.85937C7.01172 1.8125 7.32813 1.80078 10 1.80078ZM10 0C7.28516 0 6.94531.0117187 5.87891.0585938 4.81641.105469 4.08594.277344 3.45313.523438 2.79297.78125 2.23438 1.12109 1.67969 1.67969 1.12109 2.23438.78125 2.79297.523438 3.44922.277344 4.08594.105469 4.8125.0585938 5.875.0117188 6.94531 0 7.28516 0 10c0 2.7148.0117188 3.0547.0585938 4.1211.046875 1.0625.21875 1.793.464844 2.4258.257812.6601.597656 1.2187 1.15625 1.7734.554688.5547 1.113282.8984 1.769532 1.1523.636718.2461 1.363278.418 2.425778.4649 1.06641.047 1.40625.0586 4.12109.0586 2.71481 0 3.05471-.0117 4.12111-.0586 1.0625-.0469 1.793-.2188 2.4258-.4649.6562-.2539 1.2148-.5976 1.7695-1.1523.5547-.5547.8984-1.1133 1.1523-1.7695.2461-.6367.418-1.3633.4649-2.4258.047-1.0664.0586-1.4062.0586-4.1211 0-2.71484-.0117-3.05469-.0586-4.12109C19.8828 4.82031 19.7109 4.08984 19.4648 3.45703 19.2188 2.79297 18.8789 2.23438 18.3203 1.67969 17.7656 1.125 17.207.78125 16.5508.527344 15.9141.28125 15.1875.109375 14.125.0625 13.0547.0117188 12.7148 0 10 0Z" fill="currentColor"/>
+            <path d="M10 4.86328C7.16406 4.86328 4.86328 7.16406 4.86328 10 4.86328 12.8359 7.16406 15.1367 10 15.1367 12.8359 15.1367 15.1367 12.8359 15.1367 10 15.1367 7.16406 12.8359 4.86328 10 4.86328ZM10 13.332C8.16016 13.332 6.66797 11.8398 6.66797 10 6.66797 8.16016 8.16016 6.66797 10 6.66797 11.8398 6.66797 13.332 8.16016 13.332 10 13.332 11.8398 11.8398 13.332 10 13.332Z" fill="currentColor"/>
+            <path d="M16.5391 4.66016C16.5391 5.32422 16 5.85938 15.3398 5.85938 14.6758 5.85938 14.1406 5.32031 14.1406 4.66016 14.1406 3.99609 14.6797 3.46094 15.3398 3.46094 16 3.46094 16.5391 4 16.5391 4.66016Z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.tiktok.com/@nutrified.vet" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok">
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14.2272 0H10.8566V13.6232C10.8566 15.2464 9.56024 16.5797 7.94697 16.5797 6.33369 16.5797 5.03732 15.2464 5.03732 13.6232 5.03732 12.029 6.30489 10.7246 7.86056 10.6667V7.24639C4.43235 7.30433 1.66675 10.1159 1.66675 13.6232 1.66675 17.1594 4.48996 20 7.97579 20 11.4616 20 14.2848 17.1304 14.2848 13.6232V6.63767C15.5524 7.56522 17.108 8.11594 18.7501 8.14495V4.72464C16.215 4.63768 14.2272 2.55072 14.2272 0Z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.youtube.com/@nutrified_vet" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19.8008 6C19.8008 6 19.6055 4.62109 19.0039 4.01563 18.2422 3.21875 17.3906 3.21484 17 3.16797 14.2031 2.96484 10.0039 2.96484 10.0039 2.96484H9.99609C9.99609 2.96484 5.79688 2.96484 3 3.16797 2.60938 3.21484 1.75781 3.21875.996094 4.01563.394531 4.62109.203125 6 .203125 6 .203125 6 0 7.62109 0 9.23828V10.7539C0 12.3711.199219 13.9922.199219 13.9922.199219 13.9922.394531 15.3711.992187 15.9766 1.75391 16.7734 2.75391 16.7461 3.19922 16.832 4.80078 16.9844 10 17.0313 10 17.0313 10 17.0313 14.2031 17.0234 17 16.8242 17.3906 16.7773 18.2422 16.7734 19.0039 15.9766 19.6055 15.3711 19.8008 13.9922 19.8008 13.9922 19.8008 13.9922 20 12.375 20 10.7539V9.23828C20 7.62109 19.8008 6 19.8008 6ZM7.93359 12.5938V6.97266L13.3359 9.79297 7.93359 12.5938Z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://x.com/nutrified_vet" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (Twitter)">
+          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15.2718 1.58643H18.0831L11.9413 8.606 19.1666 18.1581H13.5093L9.07828 12.3648 4.00821 18.1581H1.19528L7.76445 10.6498.833252 1.58643H6.63418L10.6394 6.8817 15.2718 1.58643ZM14.2852 16.4754H15.8429L5.78775 3.1807H4.11614L14.2852 16.4754Z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/nutrified.vet" target="_blank" rel="noopener noreferrer" class="social-link fb" aria-label="Facebook">
+          <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 0C5.82036 0 0 5.82036 0 13 0 19.0965 4.19744 24.2122 9.85972 25.6173V16.9728H7.17912V13H9.85972V11.2882C9.85972 6.86348 11.8622 4.8126 16.2063 4.8126 17.03 4.8126 18.4512 4.97432 19.0325 5.13552V8.73652C18.7257 8.70428 18.1927 8.68816 17.5308 8.68816 15.3993 8.68816 14.5756 9.49572 14.5756 11.595V13H18.8219L18.0924 16.9728H14.5756V25.9048C21.0127 25.1274 26.0005 19.6466 26.0005 13 26 5.82036 20.1796 0 13 0Z" fill="currentColor"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Link buttons -->
+    <div class="links">
+      <a href="https://www.nutrified.com/?utm_source=links.nutrified.com&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer" class="btn-dark">
+        Shop Our Supplements
+      </a>
+
+      <a href="https://ampawssadors.com/" target="_blank" rel="noopener noreferrer" class="btn-dark">
+        Join the Ampawssadors
+      </a>
+
+      <a href="https://www.nutrified.com/articles/" target="_blank" rel="noopener noreferrer" class="btn-outline">
+        Read Our Blog
+      </a>
+
+      <a href="https://www.youtube.com/@buildingnutrified" target="_blank" rel="noopener noreferrer" class="btn-outline">
+        Watch on YouTube
+      </a>
+
+      <a href="https://www.tinypaws.com/" target="_blank" rel="noopener noreferrer" class="btn-light">
+        TinyPaws
+      </a>
+      <a href="https://gallery.ampawssadors.com/" class="btn-outline">Ampawssadors Gallery</a>
+      <a href="https://mineo.pl/" class="btn-outline">Mineo Minerals</a>
+      <a href="https://wa.me/35725000094" class="btn-light">WhatsApp</a>
+      <a href="mailto:info@nutrified.com" class="btn-light">Email Nutrified</a>
+      <nav aria-label="More social profiles" style="display:flex;justify-content:center;flex-wrap:wrap;gap:1rem;margin:1rem auto">
+        <a href="https://www.linkedin.com/company/nutrified/">LinkedIn</a>
+        <a href="https://www.pinterest.com/nutrified_vet/">Pinterest</a>
+        <a href="https://www.threads.net/@nutrified.vet">Threads</a>
+      </nav>
+    </div>
+
+    <!-- Footer — muddy-mischief dark section -->
+    <div class="footer">
+      <p class="footer-tagline">#getnutrified</p>
+      <p class="footer-company">Nutrified</p>
+    </div>
+
+  </main>
+</body>
 </html>
